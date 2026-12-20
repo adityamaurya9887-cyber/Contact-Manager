@@ -1,0 +1,46 @@
+name: contact_manager
+description: "Offline-first Contacts Manager App"
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI
+
+  # State Management & Dependency Injection
+  flutter_riverpod: ^2.6.1
+
+  # Local Database
+  sqflite: ^2.4.2
+  path: ^1.9.1
+
+  # API Communication
+  dio: ^5.11.1
+
+  # Navigation
+
+  # Internet Connectivity
+  connectivity_plus: ^7.3.2
+
+  # Unique ID Generation
+  uuid: ^4.7.0
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  # Testing
+  flutter_test:
+    sdk: flutter
+  mocktail: ^1.0.4
+
+  # Code Quality
+  flutter_lints: ^6.0.0
+  sqflite_common_ffi: ^2.4.0+3
+
+flutter:
+  uses-material-design: true
